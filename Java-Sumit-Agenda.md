@@ -9,8 +9,8 @@ Lightweight Enterprise Java with MicroProfile
 
 Java EE on Azure Magic Mystery Show
 
-Reza Rahman
+[Reza Rahman](Reza-Rahman)
 
 Spring Data JPA from 0-100 in 60 minutes
 
-Jens Schauder
+[Jens Schauder](Jens-Schauder)
