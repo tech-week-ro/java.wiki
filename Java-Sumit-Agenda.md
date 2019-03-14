@@ -5,7 +5,7 @@ Thread Safety with Phaser, StampedLock and VarHandle
 
 Lightweight Enterprise Java with MicroProfile
 
-Roberto Cortez
+[Roberto Cortez](Roberto-Cortez)
 
 Java EE on Azure Magic Mystery Show
 
