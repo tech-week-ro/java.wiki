@@ -1,3 +1,5 @@
+[GitHub Profile](https://github.com/schauder)
+
 ### Spring Data JPA from 0-100 in 60 minutes
 
 JPA is the most popular persistence technology for JAVA. 
