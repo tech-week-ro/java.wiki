@@ -1,4 +1,4 @@
-Welcome to the java wiki!
+# Java Sumit Agenda Bucharest Tech Week 2019# 
 
 Thread Safety with Phaser, StampedLock and VarHandle
 
