@@ -1,7 +1,7 @@
 Welcome to the java wiki!
 Thread Safety with Phaser, StampedLock and VarHandle
 
-Dr Heinz Kabutz
+[Dr Heinz Kabutz](Dr-Heinz-Kabutz)
 
 Lightweight Enterprise Java with MicroProfile
 
